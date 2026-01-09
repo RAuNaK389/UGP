@@ -1,0 +1,7 @@
+*.exe
+.vscode/
+*.pptx
+/Extra/
+z_dump/
+*.bin
+*.vti
